@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Cache and sensitive files
+.cache/
+deepl_api_key.txt
+
+# IDE settings
+.vscode/
+.idea/
